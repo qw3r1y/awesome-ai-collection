@@ -135,6 +135,8 @@ Stay updated with the latest AI research and papers.
 - [Connected Papers](https://www.connectedpapers.com) - Explore academic papers visually
 - [ResearchGate](https://www.researchgate.net) - Academic networking and papers
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Open-source animated lesson player and maintainer-published benchmark for inspecting model-generated explanations and diagrams.
 ## 🧠 Learning & Education
 
 ###  Online Courses & Tutorials
