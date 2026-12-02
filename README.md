@@ -33,6 +33,8 @@
 
 Discover and explore the latest AI tools across different categories with these comprehensive directories.
 
+- [Botstest](https://botstest.com/) - Robotics and embodied AI resource directory with robot model profiles, development tools, datasets, and learning roadmaps.
+
 ###  Multi-AI Web Sites 
 Comprehensive platforms covering all AI tool categories.
 
