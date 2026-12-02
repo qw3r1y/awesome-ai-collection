@@ -373,6 +373,8 @@ Professional AI-powered video creation and avatar tools.
 - [revid.ai](https://revid.ai) - Viral video generator with TikTok trends
 - [Munch](https://www.getmunch.com) - Extract highlights from long videos
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## 🎵 AI Music & Audio
 
 Create original music and audio with AI-powered tools.
