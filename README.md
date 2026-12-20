@@ -398,6 +398,7 @@ Create original music and audio with AI-powered tools.
 - [Play.ht](https://play.ht) - AI voice generator
 - [Resemble AI](https://www.resemble.ai) - Voice cloning and synthesis
 - [Murf AI](https://murf.ai) - AI voiceover generator
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 🎨 Creative AI Tools
 
