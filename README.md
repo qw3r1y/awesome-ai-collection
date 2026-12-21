@@ -135,6 +135,8 @@ Stay updated with the latest AI research and papers.
 - [Connected Papers](https://www.connectedpapers.com) - Explore academic papers visually
 - [ResearchGate](https://www.researchgate.net) - Academic networking and papers
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A source-grounded tutor skill and study-path app with permission-gated actions, quizzes and scripted behavior checks; own-material generation needs API keys.
 ## 🧠 Learning & Education
 
 ###  Online Courses & Tutorials
