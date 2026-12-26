@@ -372,6 +372,7 @@ Professional AI-powered video creation and avatar tools.
 - [Vidnoz](https://www.vidnoz.com) - Free AI video tools
 - [revid.ai](https://revid.ai) - Viral video generator with TikTok trends
 - [Munch](https://www.getmunch.com) - Extract highlights from long videos
+- [VidTidy](https://vidtidy.cn) - AI video subtitle/watermark removal, HD restoration and transcript extraction (Chinese site, freemium with 50 free credits)
 
 ## 🎵 AI Music & Audio
 
