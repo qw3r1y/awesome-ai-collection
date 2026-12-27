@@ -345,6 +345,9 @@ Access and deploy open-source AI models.
 
 Professional AI-powered video creation and avatar tools.
 
+###  Photo-to-Video Generators
+- [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into Hotel Lobby-style duo clips; paid 1–15-second MP4 exports in 480p or 720p.
+
 ###  Avatar & Talking Head Generators
 - [HeyGen](https://www.heygen.com) - #1 AI video with realistic avatars, 4K export, video translation
 - [Synthesia](https://www.synthesia.io) - 230+ AI avatars, 140+ languages, enterprise-ready
